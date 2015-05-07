@@ -4,8 +4,12 @@
 
 ## Contents
 1.   [GameWindow]
+  * [Render]
+  * [Collision]
 
 [GameWindow]: #gamewindow
+[Render]: #render
+[Collision]: #collision
 
 ## GameWindow
 The GameWindow class is where everything is initialized, essentially the "game window" as the name indicates.
@@ -51,4 +55,55 @@ if (asteroid1.getCollisionBox(asteroid1.image,10,10,asteroid1.image.getWidth()-2
 	asteroid1.active = false;
 }
 ```
-This is the collision code that checks when an asteroid would intersect with the ship. <add more later>
+This is the collision code that checks when an asteroid would intersect with the ship. Here you see an example of the collision code between asteroid1 and the ship itself. ADD MORE LATER!
+### Update
+```java
+public void update(GameContainer gc, int t) throws SlickException 
+{		
+	ship.update(gc,t);
+		
+	asteroid1.update(gc,t);
+	asteroid2.update(gc,t);
+	asteroid3.update(gc,t);
+	asteroid4.update(gc,t);
+	asteroid5.update(gc,t);
+		
+	Iterator<Bullet> i = bullets.iterator();
+	while(i.hasNext())
+	{
+		Bullet b = i.next();
+		if(b.isActive())
+		{
+			b.update(t);
+		} else {
+			i.remove();
+		}
+	}
+ 		
+	if(gc.getInput().isKeyPressed(Input.KEY_SPACE))
+	{
+		bullets.add(new Bullet(new Vector2f(ship.pos.x, ship.pos.y),ship.rotation));
+	}
+}
+```
+In the update function we implement the code necessary for the game objects to update in the game, as well as the iterator that will allow us to spawn more bullets in the game when the player hits the space button.
+Finally the last part of the code is the action that is executed when the space bar is pressed. It will spawn a new bullet at the position of the ship.
+### Init
+```java
+public void init(GameContainer gc) throws SlickException
+{
+	gc.setShowFPS(false); // Hide the FPS
+		
+	ship = new Ship();	
+		
+	// Create asteroids
+	asteroid1 = new Asteroid();
+	asteroid2 = new Asteroid();
+	asteroid3 = new Asteroid();
+	asteroid4 = new Asteroid();
+	asteroid5 = new Asteroid();
+	
+	bullets = new LinkedList<Bullet>();
+}
+```
+Lastly, the init function is where the objects are initialized. We've also decided to hide the FPS as we felt it wasn't necessary to display all the time.
