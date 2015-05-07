@@ -3,12 +3,20 @@ The game was written in Java and divided up into classes. To read a bit about ea
 1.   [GameWindow]
 2.   [Entity]
 3.   [Asteroid]
+  * [Setup()]
+  * [Asteroid()]
+  * [Direction]
+  * [Wrapper]
 4.   [Bullet]
 5.   [Ship]
 
 [GameWindow]: #gamewindow
 [Entity]: #entity
 [Asteroid]: #asteroid
+[Setup()]: #setup
+[Asteroid()]: #asteroid-1
+[Direction]: #direction
+[Wrapper]: #wrapper
 [Bullet]: #bullet
 [Ship]: #ship
 
