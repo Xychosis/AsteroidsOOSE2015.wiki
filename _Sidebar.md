@@ -1,7 +1,19 @@
-* [Home][home]
-* [How to play][howtoplay]
-* [Game code][code]
+* [Home]
+* [How to play]
+* [Game code]
+  *  [GameWindow]
+  *  [Entity]
+  *  [Asteroid]
+  *  [Bullet]
+  *  [Ship]
+  *  [Misc]
 
-[home]: https://github.com/Xychosis/AsteroidsOOSE2015/wiki/Home
-[howtoplay]: https://github.com/Xychosis/AsteroidsOOSE2015/wiki/How-to-Play
-[code]: https://github.com/Xychosis/AsteroidsOOSE2015/wiki/Code
+[Home]: https://github.com/Xychosis/AsteroidsOOSE2015/wiki/Home
+[How to play]: https://github.com/Xychosis/AsteroidsOOSE2015/wiki/How-to-Play
+[Game code]: https://github.com/Xychosis/AsteroidsOOSE2015/wiki/Code
+[GameWindow]: https://github.com/Xychosis/AsteroidsOOSE2015/wiki/GameWindow
+[Entity]: https://github.com/Xychosis/AsteroidsOOSE2015/wiki/Entity
+[Asteroid]: https://github.com/Xychosis/AsteroidsOOSE2015/wiki/Asteroid
+[Bullet]: https://github.com/Xychosis/AsteroidsOOSE2015/wiki/Bullet
+[Ship]: https://github.com/Xychosis/AsteroidsOOSE2015/wiki/Ship
+[Misc]: https://github.com/Xychosis/AsteroidsOOSE2015/wiki/Misc
