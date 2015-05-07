@@ -13,7 +13,7 @@
 [Bullet()]: #bullet-1
 [If (active)]: #if-active
 [If (lived)]: #if-lived
-[isActive()]: #isActive
+[isActive()]: #isactive
 
 ## Bullet
 The bullet class is where the parameters of the bullet is defined.
