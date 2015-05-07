@@ -42,7 +42,7 @@ public Bullet (Vector2f startPos, float rotation) throws SlickException
 	image = bullet;
 }
 ```
-Text
+In the Bullet() function we declare the starting coordinates for the bullet, and the speed and trajectory of it. We also declare the graphic for it. The bullet is designed to spawn immediately in front of the ship, and then shoot forward in that direction.
 ### If (active)
 ```java
 if(active)
@@ -52,7 +52,7 @@ if(active)
 	lived += t;
 }
 ```
-Text
+This is a simple if statement to check when the bullet itself is active. When such is the case, it will add the speed to bullet so that it'll have movement, and at the same time it will start the internal timer. This timer is used to determine how long the bullet should remain active for. 
 ### If (lived)
 ```java
 if(lived >= 2000)
@@ -60,7 +60,7 @@ if(lived >= 2000)
 	active  = false;
 }
 ```
-Text
+Building upon the previous if statement, this one toggles off the bullet when the internal timer for the bullet has reached the designated value.
 ### Render
 ```java
 public void render() throws SlickException 
@@ -71,7 +71,7 @@ public void render() throws SlickException
 	}
 }
 ```
-Text
+This is an extension of the two previous if statements. When the bullet is active, it will render.
 ### isActive()
 ```java
 public boolean isActive()
@@ -79,4 +79,4 @@ public boolean isActive()
 	return active;
 }
 ```
-Text
+Returns active for when the bullet is, as explained in the previous snippets of code, active.
