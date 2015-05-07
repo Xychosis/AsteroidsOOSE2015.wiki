@@ -17,5 +17,5 @@
 [Asteroid]: https://github.com/Xychosis/AsteroidsOOSE2015/wiki/Asteroid
 [Bullet]: https://github.com/Xychosis/AsteroidsOOSE2015/wiki/Bullet
 [Ship]: https://github.com/Xychosis/AsteroidsOOSE2015/wiki/Ship
-[Misc]: https://github.com/Xychosis/AsteroidsOOSE2015/wiki/Misc
+[Misc]: https://github.com/Xychosis/AsteroidsOOSE2015/wiki/Code#misc
 [UML]: https://github.com/Xychosis/AsteroidsOOSE2015/wiki/UML
