@@ -92,6 +92,9 @@ public void update(GameContainer container, int delta)
 	}
 ```
 This part of the code determines what direction the asteroid will be moving in by running several if statements. The value of 'dir' is randomized at the creation of the asteroid. This was a quick and easy way to code direction.
+## Bullet
+## Ship
+## Misc.
 ### Wrapper
 ```java
 	// Wraps height
@@ -114,5 +117,11 @@ This part of the code determines what direction the asteroid will be moving in b
 }
 ```
 The final part of the asteroids class is the wrapper code. Initially we wanted to put the wrapper in the entity class, but had trouble getting it to work so it was just put into each individual class.
-## Bullet
-## Ship
+### Collision Detection
+```java
+Rectangle getCollisionBox(Image sprite, int offsetX, int offsetY, int offsetWidth, int offsetHeight)
+{
+	return new Rectangle((int)pos.x + offsetX, (int)pos.y + offsetY, sprite.getWidth() + offsetWidth, sprite.getHeight() + offsetHeight); 
+}
+```
+This function is used to create the collision detection. Every class that requires collision detection has this appended to it and is then called and defined in the GameWindow class.
