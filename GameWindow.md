@@ -6,5 +6,5 @@
 ## Contents
 1.   [GameWindow]
 
-## 1. GameWindow
+## GameWindow
 The GameWindow class is where everything is initialized, essentially the "game window" as the name indicates.
