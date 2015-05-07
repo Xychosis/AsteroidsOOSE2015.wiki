@@ -36,6 +36,7 @@ Image asteroid = new Image("data/asteroids.png");
 Image asteroidSmall = new Image("data/asteroids.png");
 ```
 We start by declaring the variables for use specifically in creation of the asteroids. These are used in relation to every instance of an asteroid. This was done so that the values could be randomized for every instance of one created.
+***
 ```java
 private void Setup() throws SlickException
 { 
@@ -48,6 +49,7 @@ private void Setup() throws SlickException
 }
 ```
 Here we define the movement, and direction of an asteroid. The reason this was put in their own function is so that we only have one way of randomizing it, and could easily change it for all of the asteroids in the game.
+***
 ```java
 public Asteroid() throws SlickException
 {
@@ -59,5 +61,46 @@ public Asteroid() throws SlickException
 }
 ```
 This is the function for the big asteroids. We start by randomizing the X and Y coordinates of the asteroid itself, we then declare the graphics for it and finally fetch the movement as defined in the Setup() function.
+***
+```java
+public void update(GameContainer container, int delta)
+{
+	// Check for the direction of the asteroid, then apply the movement to it
+	if (dir == 0)
+	{
+		pos.x += dx;
+		pos.y += dy;
+	} else if (dir == 1)
+	{
+		pos.x -= dx;
+		pos.y -= dy;
+	} else if (dir == 2)
+	{
+		pos.x -= dx;
+		pos.y += dy;
+	} else if (dir == 3) {
+		pos.x += dx;
+		pos.y -= dy;	
+	}
+	
+	// Wraps height
+	if (0 > pos.x + image.getHeight())
+	{
+		pos.x = GameWindow.height;
+	} else if (pos.x > GameWindow.height)
+	{
+		pos.x = -image.getHeight();
+	}
+	   
+	// Wraps width
+	if (0 > pos.y + image.getWidth())
+	{
+		pos.y = GameWindow.width;
+	} else if (pos.y > GameWindow.width)
+	{
+		pos.y = -image.getWidth();
+	}
+}
+```
 ## Bullet
 ## Ship
