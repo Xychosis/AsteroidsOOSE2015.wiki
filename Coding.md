@@ -8,6 +8,8 @@ The game was written in Java and divided up into classes. To read a bit about ea
   * [Direction]
 4.   [Bullet]
 5.   [Ship]
+  * [Ship()]
+  * [Controls]
 6.   [Misc]
   * [Wrapper]
   * [Collision Detection]
@@ -20,6 +22,8 @@ The game was written in Java and divided up into classes. To read a bit about ea
 [Direction]: #direction
 [Bullet]: #bullet
 [Ship]: #ship
+[Ship()]: #ship-1
+[Controls]: #controls
 [Misc]: #misc
 [Wrapper]: #wrapper
 [Collision Detection]: #collision-detection
