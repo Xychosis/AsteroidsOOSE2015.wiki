@@ -7,6 +7,7 @@
   *  [Bullet]
   *  [Ship]
   *  [Misc]
+* [UML]
 
 [Home]: https://github.com/Xychosis/AsteroidsOOSE2015/wiki/Home
 [How to play]: https://github.com/Xychosis/AsteroidsOOSE2015/wiki/How-to-Play
@@ -17,3 +18,4 @@
 [Bullet]: https://github.com/Xychosis/AsteroidsOOSE2015/wiki/Bullet
 [Ship]: https://github.com/Xychosis/AsteroidsOOSE2015/wiki/Ship
 [Misc]: https://github.com/Xychosis/AsteroidsOOSE2015/wiki/Misc
+[UML]: https://github.com/Xychosis/AsteroidsOOSE2015/wiki/UML
