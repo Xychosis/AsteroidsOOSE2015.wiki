@@ -30,10 +30,10 @@ This was done so that we would not have to define them in each and every class.
 The asteroid class is where the parameters of the asteroid is defined.
 ```java
 public float dx, dy;
-	public int dir;
-	public float size;
-	Image asteroid = new Image("data/asteroids.png");
-	Image asteroidSmall = new Image("data/asteroids.png");
+public int dir;
+public float size;
+Image asteroid = new Image("data/asteroids.png");
+Image asteroidSmall = new Image("data/asteroids.png");
 ```
 We start by declaring the variables for use specifically in creation of the asteroids. These are used in relation to every instance of an asteroid. This was done so that the values could be randomized for every instance of one created.
 ```java
