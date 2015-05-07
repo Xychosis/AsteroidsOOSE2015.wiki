@@ -1,6 +1,6 @@
 [Home] > [Game code] > [GameWindow]
 [Home]: https://github.com/Xychosis/AsteroidsOOSE2015/wiki/Home
-[Game code]: https://github.com/Xychosis/AsteroidsOOSE2015/wiki/Coding
+[Game code]: https://github.com/Xychosis/AsteroidsOOSE2015/wiki/Code
 [GameWindow]: https://github.com/Xychosis/AsteroidsOOSE2015/wiki/GameWindow
 
 ## Contents
