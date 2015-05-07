@@ -1,6 +1,8 @@
 [Home] > Code
 [Home]: https://github.com/Xychosis/AsteroidsOOSE2015/wiki/Home
 
+The game was written in Java and divided up into classes. To read a bit about each individual class, click its name on the list.
+
 ## Contents
 1.   [GameWindow]
 2.   [Entity]
@@ -15,6 +17,3 @@
 [Bullet]: https://github.com/Xychosis/AsteroidsOOSE2015/wiki/Bullet
 [Ship]: https://github.com/Xychosis/AsteroidsOOSE2015/wiki/Ship
 [Misc]: https://github.com/Xychosis/AsteroidsOOSE2015/wiki/Misc
-
-# The code
-The game was written in Java and divided up into classes. To read a bit about each individual class, click its name on the list.
