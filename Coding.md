@@ -14,6 +14,8 @@ The game was written in Java and divided up into classes. To read a bit about ea
 
 # Classes
 ## GameWindow
+The GameWindow class is where everything is initialized, essentially the "game window" as the name indicates.
+
 ## Entity
 The Entity class is used primarily as a way to define Vectors and floats that are used in relation to the movement of all objects in the game itself. It is also used to define the default scale of each object. It is used for nothing else.
 ```java
