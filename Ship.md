@@ -1,7 +1,6 @@
-[Home] > [Code] > [Ship]
+[Home] > [Code] > Ship
 [Home]: https://github.com/Xychosis/AsteroidsOOSE2015/wiki/Home
 [Code]: https://github.com/Xychosis/AsteroidsOOSE2015/wiki/Code
-[Ship]: https://github.com/Xychosis/AsteroidsOOSE2015/wiki/Ship
 
 ## Contents
 1.   [Ship]
