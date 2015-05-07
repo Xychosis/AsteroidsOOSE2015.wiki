@@ -1,5 +1,8 @@
-The game was written in Java and divided up into classes. To read a bit about each individual class, click its name on the list.
+[Home] > [Game code]
+[Home]: https://github.com/Xychosis/AsteroidsOOSE2015/wiki/Home
+[Game code]: https://github.com/Xychosis/AsteroidsOOSE2015/wiki/Code
 
+## Contents
 1.   [GameWindow]
 2.   [Entity]
 3.   [Asteroid]
@@ -28,7 +31,9 @@ The game was written in Java and divided up into classes. To read a bit about ea
 [Wrapper]: #wrapper
 [Collision Detection]: #collision-detection
 
-# Classes
+# The code
+The game was written in Java and divided up into classes. To read a bit about each individual class, click its name on the list.
+
 ## GameWindow
 The GameWindow class is where everything is initialized, essentially the "game window" as the name indicates.
 
