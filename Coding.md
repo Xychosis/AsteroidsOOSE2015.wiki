@@ -36,7 +36,7 @@ Image asteroid = new Image("data/asteroids.png");
 Image asteroidSmall = new Image("data/asteroids.png");
 ```
 We start by declaring the variables for use specifically in creation of the asteroids. These are used in relation to every instance of an asteroid. This was done so that the values could be randomized for every instance of one created.
-### Setup()
+### Setup
 ```java
 private void Setup() throws SlickException
 { 
@@ -49,7 +49,7 @@ private void Setup() throws SlickException
 }
 ```
 Here we define the movement, and direction of an asteroid. The reason this was put in their own function is so that we only have one way of randomizing it, and could easily change it for all of the asteroids in the game.
-### Asteroid()
+### Asteroid
 ```java
 public Asteroid() throws SlickException
 {
