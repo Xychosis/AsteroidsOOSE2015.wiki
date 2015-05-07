@@ -6,9 +6,11 @@ The game was written in Java and divided up into classes. To read a bit about ea
   * [Setup()]
   * [Asteroid()]
   * [Direction]
-  * [Wrapper]
 4.   [Bullet]
 5.   [Ship]
+6.   [Misc]
+  * [Wrapper]
+  * [Collision Detection]
 
 [GameWindow]: #gamewindow
 [Entity]: #entity
@@ -16,9 +18,11 @@ The game was written in Java and divided up into classes. To read a bit about ea
 [Setup()]: #setup
 [Asteroid()]: #asteroid-1
 [Direction]: #direction
-[Wrapper]: #wrapper
 [Bullet]: #bullet
 [Ship]: #ship
+[Misc]: #misc
+[Wrapper]: #wrapper
+[Collision Detection]: #collision-detection
 
 # Classes
 ## GameWindow
@@ -37,11 +41,16 @@ This was done so that we would not have to define them in each and every class.
 ## Asteroid
 The asteroid class is where the parameters of the asteroid is defined.
 ```java
-public float dx, dy;
-public int dir;
-public float size;
-Image asteroid = new Image("data/asteroids.png");
-Image asteroidSmall = new Image("data/asteroids.png");
+public class Asteroid extends Entity {
+	
+	public float dx, dy;
+	public int dir;
+	public float size;
+	Image asteroid = new Image("data/asteroids.png");
+	Image asteroidSmall = new Image("data/asteroids.png");
+	public boolean active = true;
+	
+	Random random = new Random();
 ```
 We start by declaring the variables for use specifically in creation of the asteroids. These are used in relation to every instance of an asteroid. This was done so that the values could be randomized for every instance of one created.
 ### Setup()
@@ -90,10 +99,68 @@ public void update(GameContainer container, int delta)
 		pos.x += dx;
 		pos.y -= dy;	
 	}
+
+[...]
+}
 ```
 This part of the code determines what direction the asteroid will be moving in by running several if statements. The value of 'dir' is randomized at the creation of the asteroid. This was a quick and easy way to code direction.
 ## Bullet
 ## Ship
+The ship class is where the parameters, and the player input, of the ship is defined.
+```java
+public class Ship extends Entity {
+
+	public static Input input = null;
+	Image ship = new Image("data/ship3.png");
+	private double rotAmt = 0.3;
+	public float accelForce = (float) 0.0055;
+	public double forceX, forceY;
+```
+As with the asteroid class, we start by declaring the variables for use specifically in creation of the ship. We define the variables used in relation to the ship's movement, and set up the input that is used for the controls of the ship.
+### Ship()
+```java
+public Ship() throws SlickException
+{
+	// Load image, and subtract the image height/width from the ship's positioning
+	image = ship;
+	input = new Input(0);
+	pos.y = (GameWindow.width / 2) - image.getWidth() / 2;
+	pos.x = (GameWindow.height / 2) - image.getHeight() / 4;
+}
+```
+In the Ship() function we declare the starting coordinates for the ship, as well as define the graphics for it and set up the input. We decided to set the starting coordinates at the center of the screen as that is also how it's defined in the original Asteroids game.
+### Controls
+```java
+if(input.isKeyDown(Input.KEY_A))
+{
+	rotation -= rotAmt * delta;
+	image.rotate((float)(-rotAmt * delta));
+}
+	
+if(input.isKeyDown(Input.KEY_D))
+{
+	rotation += rotAmt * delta;
+	image.rotate((float) (rotAmt * delta));
+}
+		
+if(input.isKeyDown(Input.KEY_W))
+{	
+	forceY = (accelForce * delta) * Math.sin(Math.toRadians(rotation));
+	forceX = (accelForce * delta) * Math.cos(Math.toRadians(rotation));
+			
+	vel.x += (float)forceX;
+	vel.y += (float)forceY;
+}
+		
+	// Apply movement to the ship
+	pos.x += vel.x;
+	pos.y += vel.y;
+		
+	// Apply velocity decay
+	vel.x *= 0.98;
+	vel.y *= 0.98;
+```
+Here we define the ship's controls. The A and D keys are used to rotate the ship. In order for us to spawn the bullet in the correct position while playing it was important that we rotate the actual image so that we could just easily have the bullet spawn in front of the image.
 ## Misc.
 These are misc. parts of the game's code. Some of these are put into each individual class to make the function work.
 ### Wrapper
