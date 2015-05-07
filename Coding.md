@@ -95,28 +95,28 @@ This part of the code determines what direction the asteroid will be moving in b
 ## Bullet
 ## Ship
 ## Misc.
+These are misc. parts of the game's code. Some of these are put into each individual class to make the function work.
 ### Wrapper
 ```java
-	// Wraps height
-	if (0 > pos.x + image.getHeight())
-	{
-		pos.x = GameWindow.height;
-	} else if (pos.x > GameWindow.height)
-	{
-		pos.x = -image.getHeight();
-	}
+// Wraps height
+if (0 > pos.x + image.getHeight())
+{
+	pos.x = GameWindow.height;
+} else if (pos.x > GameWindow.height)
+{
+	pos.x = -image.getHeight();
+}
 	   
-	// Wraps width
-	if (0 > pos.y + image.getWidth())
-	{
-		pos.y = GameWindow.width;
-	} else if (pos.y > GameWindow.width)
-	{
-		pos.y = -image.getWidth();
-	}
+// Wraps width
+if (0 > pos.y + image.getWidth())
+{
+	pos.y = GameWindow.width;
+} else if (pos.y > GameWindow.width)
+{
+	pos.y = -image.getWidth();
 }
 ```
-The final part of the asteroids class is the wrapper code. Initially we wanted to put the wrapper in the entity class, but had trouble getting it to work so it was just put into each individual class.
+This is the wrapper code. Initially we wanted to put the wrapper in the entity class, but had trouble getting it to work so it was just put into each individual class.
 ### Collision Detection
 ```java
 Rectangle getCollisionBox(Image sprite, int offsetX, int offsetY, int offsetWidth, int offsetHeight)
