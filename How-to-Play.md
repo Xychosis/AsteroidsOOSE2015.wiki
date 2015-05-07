@@ -5,6 +5,6 @@ The objective of Asteroids is to destroy all of the asteroids on the screen. Whe
 
 In order to play you will use the following controls:
 
-W moves your ship forward
-A and D will rotate your ship to the left, or right, respectively.
+W moves your ship forward.  
+A and D will rotate your ship to the left, or right, respectively.  
 Space will let you shoot bullets.
