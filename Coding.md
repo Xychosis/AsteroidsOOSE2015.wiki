@@ -7,10 +7,14 @@ The game was written in Java and divided up into classes. To read a bit about ea
 5.   [Ship]
 
 [GameWindow]: #gamewindow
-[Entity]: http://
-[Asteroid]: http://
-[Bullet]: http://
-[Ship]: http://
+[Entity]: #entity
+[Asteroid]: #asteroid
+[Bullet]: #bullet
+[Ship]: #ship
 
 # Classes
 ## GameWindow
+## Entity
+## Asteroid
+## Bullet
+## Ship
