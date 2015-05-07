@@ -5,9 +5,15 @@
 ## Contents
 1.   [Bullet]
    * [Bullet()]
+   * [If (active)]
+   * [If (lived)]
+   * [isActive()]
 
 [Bullet]: #bullet
 [Bullet()]: #bullet-1
+[If (active)]: #if-active
+[If (lived)]: #if-lived
+[isActive()]: #isActive-1
 
 ## Bullet
 The bullet class is where the parameters of the bullet is defined.
@@ -46,3 +52,31 @@ if(active)
 	lived += t;
 }
 ```
+Text
+### If (lived)
+```java
+if(lived >= 2000)
+{
+	active  = false;
+}
+```
+Text
+### Render
+```java
+public void render() throws SlickException 
+{
+	if(active)
+	{
+		image.draw(pos.getX(), pos.getY());
+	}
+}
+```
+Text
+### isActive()
+```java
+public boolean isActive()
+{
+	return active;
+}
+```
+Text
