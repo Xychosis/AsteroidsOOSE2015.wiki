@@ -1,7 +1,6 @@
 [Home] > [Code] > [Entity]
 [Home]: https://github.com/Xychosis/AsteroidsOOSE2015/wiki/Home
 [Code]: https://github.com/Xychosis/AsteroidsOOSE2015/wiki/Code
-[Entity]: https://github.com/Xychosis/AsteroidsOOSE2015/wiki/Entity
 
 ## Contents
 2.   [Entity]
