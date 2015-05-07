@@ -6,10 +6,14 @@
 1.   [GameWindow]
   * [Render]
   * [Collision]
+  * [Update]
+  * [Init]
 
 [GameWindow]: #gamewindow
 [Render]: #render
 [Collision]: #collision
+[Update]: #update
+[Init]: #init
 
 ## GameWindow
 The GameWindow class is where everything is initialized, essentially the "game window" as the name indicates.
