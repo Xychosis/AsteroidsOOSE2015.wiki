@@ -27,5 +27,37 @@ protected float scale = 1.0f;
 ```
 This was done so that we would not have to define them in each and every class.
 ## Asteroid
+The asteroid class is where the parameters of the asteroid is defined.
+```java
+public float dx, dy;
+	public int dir;
+	public float size;
+	Image asteroid = new Image("data/asteroids.png");
+	Image asteroidSmall = new Image("data/asteroids.png");
+```
+We start by declaring the variables for use specifically in creation of the asteroids. These are used in relation to every instance of an asteroid. This was done so that the values could be randomized for every instance of one created.
+```java
+private void Setup() throws SlickException
+{ 
+	// Generate random numbers to determine speed
+	dx = random.nextInt(5);
+	dy = random.nextInt(5);
+				
+	// Generate a random number to determine direction
+	dir = random.nextInt(3);
+}
+```
+Here we define the movement, and direction of an asteroid. The reason this was put in their own function is so that we only have one way of randomizing it, and could easily change it for all of the asteroids in the game.
+```java
+public Asteroid() throws SlickException
+{
+	// Initialize asteroid graphics, and determine starting position
+	pos.y = random.nextInt(GameWindow.height);
+	pos.x = random.nextInt(GameWindow.width);
+	image = asteroid;
+	Setup();
+}
+```
+This is the function for the big asteroids. We start by randomizing the X and Y coordinates of the asteroid itself, we then declare the graphics for it and finally fetch the movement as defined in the Setup() function.
 ## Bullet
 ## Ship
