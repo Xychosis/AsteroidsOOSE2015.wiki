@@ -1,5 +1,5 @@
 * [Home][home]
-* [How to play][howtoplay]
+* [How to Play][howtoplay]
 * [Game code][code]
 
 [home]: https://github.com/Xychosis/AsteroidsOOSE2015/wiki/Home
