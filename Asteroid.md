@@ -7,11 +7,13 @@
   * [Setup()]
   * [Asteroid()]
   * [Direction]
+  * [isActive()]
 
 [Asteroid]: #asteroid
 [Setup()]: #setup
 [Asteroid()]: #asteroid-1
 [Direction]: #direction
+[isActive()]: #isactive
 
 ## Asteroid
 
@@ -85,3 +87,14 @@ if (dir == 0)
 ```
 
 This part of the code determines what direction the asteroid will be moving in by running several if statements. The value of 'dir' is randomized at the creation of the asteroid. This was a quick and easy way to code direction.
+
+### isActive()
+
+```java
+public boolean isActive()
+{
+	return active;
+}
+```
+
+Returns active for when the bullet is, as explained in the previous snippets of code, active.
