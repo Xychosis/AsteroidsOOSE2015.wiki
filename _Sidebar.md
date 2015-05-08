@@ -8,7 +8,7 @@
   *  [Ship]
 * [UML]
 
-[Download the game][download]
+[Download the game](https://github.com/Xychosis/AsteroidsOOSE2015/releases/tag/1.0)
 
 [Home]: https://github.com/Xychosis/AsteroidsOOSE2015/wiki/Home
 [How to play]: https://github.com/Xychosis/AsteroidsOOSE2015/wiki/How-to-Play
@@ -19,4 +19,3 @@
 [Bullet]: https://github.com/Xychosis/AsteroidsOOSE2015/wiki/Bullet
 [Ship]: https://github.com/Xychosis/AsteroidsOOSE2015/wiki/Ship
 [UML]: https://github.com/Xychosis/AsteroidsOOSE2015/wiki/UML
-[download]: https:
