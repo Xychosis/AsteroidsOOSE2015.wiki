@@ -6,4 +6,4 @@ This project was created as part of the 4th semester OOSE class. It is the manda
 
 This wiki serves as documentation for the project, specifically it will touch upon how the project was coded and why it was coded as such.
 
-[Download the game](https://github.com/JennyJJR/AsteroidsOOSE2015/releases/tag/1.0)
+[Download the game](https://github.com/Xychosis/AsteroidsOOSE2015/releases/tag/1.0)
