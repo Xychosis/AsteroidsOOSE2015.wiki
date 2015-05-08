@@ -99,7 +99,6 @@ Returns active for when the bullet is, as explained in the previous snippets of 
 ### getCollisionBox
 
 ```java
-// Collider method. Returns true if bullet collides with the asteroid
 boolean getCollisionBox(Asteroid other)
 {
 	return (this.pos.x - this.image.getWidth()/2 < other.pos.x + other.image.getWidth()/2) &&
