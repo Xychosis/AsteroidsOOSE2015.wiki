@@ -1,6 +1,7 @@
 [Home] > How to play
 [Home]: https://github.com/Xychosis/AsteroidsOOSE2015/wiki/Home
 ![](http://i.imgur.com/LzGsyjC.png)  
+
 The objective of Asteroids is to destroy all of the asteroids on the screen. When you hit one you will receive points. The player should avoid collision with an asteroid as that will lead to a loss of one life. The game will continue until the player has run out of lives.
 
 ## Controls
