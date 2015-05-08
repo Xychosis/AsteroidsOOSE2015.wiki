@@ -1,5 +1,6 @@
 [Home] > Code
 [Home]: https://github.com/Xychosis/AsteroidsOOSE2015/wiki/Home
+![](http://i.imgur.com/oqqW06Q.png)  
 
 The game was written in Java and divided up into classes. To read a bit about each individual class, click its name on the list.
 
