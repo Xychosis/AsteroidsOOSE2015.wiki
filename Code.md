@@ -12,7 +12,6 @@ The game was written in Java and divided up into classes. To read a bit about ea
 5.   [Ship]
 6.   [Misc]
   * [Wrapper]
-  * [Collision Detection]
 
 [GameWindow]: https://github.com/Xychosis/AsteroidsOOSE2015/wiki/GameWindow
 [Entity]: https://github.com/Xychosis/AsteroidsOOSE2015/wiki/Entity
