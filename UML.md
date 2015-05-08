@@ -1,3 +1,3 @@
 [Home] > UML
 [Home]: https://github.com/Xychosis/AsteroidsOOSE2015/wiki/Home
-![Asteroids UML](https://cloud.githubusercontent.com/assets/9080044/7534664/fc78b892-f57c-11e4-90eb-5cb33907e99f.png)
+![UML Asteroids](https://cloud.githubusercontent.com/assets/9080044/7535054/3a03f092-f581-11e4-9f30-3dd2a3a59065.png)
