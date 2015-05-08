@@ -1,8 +1,8 @@
 [Home] > UML
 [Home]: https://github.com/Xychosis/AsteroidsOOSE2015/wiki/Home
-![UML Asteroids](https://cloud.githubusercontent.com/assets/9080044/7535054/3a03f092-f581-11e4-9f30-3dd2a3a59065.png)
-![UML GameWindow](https://cloud.githubusercontent.com/assets/9080044/7535536/9d5b9cee-f586-11e4-9496-a60bbe8f357f.png)
-![UML Entity](https://cloud.githubusercontent.com/assets/9080044/7535545/ba8b3388-f586-11e4-8491-e6d66fe01f43.png)
-![UML Ship](https://cloud.githubusercontent.com/assets/9080044/7535552/d36f4600-f586-11e4-8ba0-13b37ad5c2cf.png)
-![UML Asteroid](https://cloud.githubusercontent.com/assets/9080044/7535549/c9d6e80a-f586-11e4-8668-ba71d47881fb.png)
-![UML Bullet](https://cloud.githubusercontent.com/assets/9080044/7535556/ddb6abee-f586-11e4-8b02-e9a31cc79356.png)
+![UML Asteroids](https://cloud.githubusercontent.com/assets/9080044/7537338/69bea806-f598-11e4-938f-c82e686beb96.png)
+![GameWindow](https://cloud.githubusercontent.com/assets/9080044/7537314/3942b19a-f598-11e4-9dca-f369ae638198.png)
+![Entity](https://cloud.githubusercontent.com/assets/9080044/7537319/42ebdaaa-f598-11e4-9b74-b34d17c64993.png)
+![Ship](https://cloud.githubusercontent.com/assets/9080044/7537331/568a7dd2-f598-11e4-8522-0208ecdf9249.png)
+![Asteroid](https://cloud.githubusercontent.com/assets/9080044/7537324/4bf3fe2a-f598-11e4-8ead-3c4ee0c34fe3.png)
+![Bullet](https://cloud.githubusercontent.com/assets/9080044/7537334/5e13f95c-f598-11e4-8bf5-1f8bbf9ed94b.png)
