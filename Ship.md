@@ -6,10 +6,12 @@
 1.   [Ship]
   * [Ship()]
   * [Controls]
+  * [getCollisionBox()]
 
 [Ship]: #ship
 [Ship()]: #ship-1
 [Controls]: #controls
+[getCollisionBox()]: #getcollisionbox
 
 ## Ship
 
@@ -84,3 +86,17 @@ if(input.isKeyDown(Input.KEY_A))
 Here we define the ship's controls. The A and D keys are used to rotate the ship. In order for us to spawn the bullet in the correct position while playing it was important that we rotate the actual image so that we could just easily have the bullet spawn in front of the image.
 
 Finally the W key controls the forward momentum. The ship in the original Asteroids still moves a bit when the key is no longer pressed so we emulated the same effect in our version. To do this we applied the movement to the position variables all the time, and then at the same time also had a decay applied to the position. This is so that the ship doesn't stop abruptly when the player stops holding the W key.
+
+### getCollisionBox
+
+```java
+boolean getCollisionBox(Asteroid other)
+{
+	return (this.pos.x - this.image.getWidth()/2 < other.pos.x + other.image.getWidth()/2) &&
+	(other.pos.x - other.image.getWidth()/2 < this.pos.x + this.image.getWidth()/2) &&
+	(this.pos.y - this.image.getHeight()/2< other.pos.y + other.image.getHeight()/2) &&
+	(other.pos.y - other.image.getHeight()/2 < this.pos.y + this.image.getHeight()/2);	
+}
+```
+
+This is the getter for the collision box of the bullet class. It will return the values for the collision code.
